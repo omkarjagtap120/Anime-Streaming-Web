@@ -1,6 +1,4 @@
 <div align="center">
-
-<img width="90" src="https://img.icons8.com/fluency/90/animating.png" alt="Anime Icon"/>
 # Anime Streaming Web
 **Search, browse, and stream anime — built with Next.js and powered by live API data.**
 
