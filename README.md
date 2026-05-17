@@ -9,7 +9,7 @@
 [![Playwright](https://img.shields.io/badge/Scraping-Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)](https://playwright.dev)
 [![Vercel](https://img.shields.io/badge/Deployed-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://vercel.com)
 <br/>
-🔴 **[Live Demo →](https://project6969696969.vercel.app/)**
+🔴 **[Live Demo →](https://ouranime.vercel.app/)**
 <br/>
 [✨ Features](#-features) • [📸 Screenshots](#-screenshots) • [🚀 Quick Start](#-quick-start) • [🏗️ Architecture](#️-architecture) • [🔌 API Reference](#-api-reference)
 </div
