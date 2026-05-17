@@ -69,8 +69,8 @@ User filters by genre → browses episodes → watches
       <sub><b>Search Results</b></sub>
     </td>
     <td align="center">
-      <img src="screenshots/genre_filter.png" width="280"/><br/>
-      <sub><b>Genre Filter</b></sub>
+      <img src="screenshots/mobhome.png" width="280"/><br/>
+      <sub><b>Mobile Home Page</b></sub>
     </td>
   </tr>
   <tr>
